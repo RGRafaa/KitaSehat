@@ -21,7 +21,7 @@ class Complaint extends Model
     // RELATION: Complaint dimiliki oleh Client (User role client)
     public function client()
     {
-        return $this->belongsTo(User::class, 'client_id');
+        return $this->belongsTo(Client::class, 'client_id');
     }
 
     // RELATION: Satu complaint bisa punya banyak responses
